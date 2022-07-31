@@ -51,7 +51,6 @@
 
 [💻 스프린트 회의](https://github.com/soon-my-room/soon_my_room/wiki/220714-%7C-%EC%8A%A4%ED%94%84%EB%A6%B0%ED%8A%B8-%ED%9A%8C%EC%9D%98)
 
-📝 커밋 및 코딩 컨벤션
+[📝 커밋 및 코딩 컨벤션](https://github.com/soon-my-room/soon_my_room/wiki/%EC%BB%A4%EB%B0%8B-%EB%B0%8F-%EC%BD%94%EB%94%A9-%EC%BB%A8%EB%B2%A4%EC%85%98)
 
-✔️ 깃 브랜치 전략
 
